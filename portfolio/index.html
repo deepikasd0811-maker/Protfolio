@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Deepika N — Portfolio</title>
+  
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#hero">DN<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="theme-toggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-eyebrow reveal">B.Tech Computer Science &amp; Business Systems</p>
+        <h1 class="hero-name reveal">Deepika<br><span class="accent">N.</span></h1>
+        <p class="hero-bio reveal">Aspiring Software Developer passionate about technology, problem-solving, and building innovative solutions that make a difference.</p>
+        
+      </div>
+      <div class="hero-image reveal">
+        <div class="image-ring">
+          <div class="image">
+    <img src="deepika.jpg" alt="Deepika N" class="profile-img">
+</div>
+        </div>
+        <div class="floating-badge badge-1"><i class="fa-brands fa-java"></i> Java</div>
+        <div class="floating-badge badge-2"><i class="fa-brands fa-python"></i> Python</div>
+        <div class="floating-badge badge-3"><i class="fa-solid fa-code"></i> Web Dev</div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label reveal">01 / About</div>
+      <h2 class="section-title reveal">Who I Am</h2>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>I'm <strong>Deepika N</strong>, a B.Tech Computer Science and Business Systems student with a genuine passion for programming, learning new technologies, and building real-world solutions.</p>
+          <p>I blend technical skill with strong communication abilities — enabling me to bridge the gap between complex engineering concepts and practical business outcomes. My background in both CS and business systems gives me a unique perspective on how technology drives innovation.</p>
+          <p>I thrive in collaborative environments, enjoy leading teams toward shared goals, and believe that the best software is built by people who care deeply about the problem they're solving.</p>
+        </div>
+        <div class="about-cards reveal">
+          <div class="trait-card">
+            <i class="fa-solid fa-comments"></i>
+            <h4>Communication</h4>
+            <p>Articulate technical ideas clearly to diverse audiences.</p>
+          </div>
+          <div class="trait-card">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h4>Problem Solving</h4>
+            <p>Analytical mindset with a structured approach to challenges.</p>
+          </div>
+          <div class="trait-card">
+            <i class="fa-solid fa-users"></i>
+            <h4>Teamwork</h4>
+            <p>Collaborative team player and emerging leader.</p>
+          </div>
+          <div class="trait-card">
+            <i class="fa-solid fa-rocket"></i>
+            <h4>Innovation</h4>
+            <p>Always exploring new technologies and creative solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label reveal">02 / Skills</div>
+      <h2 class="section-title reveal">Technical Expertise</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fa-solid fa-code"></i> Programming Languages</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span><i class="fa-brands fa-java"></i> Java</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span><i class="fa-brands fa-python"></i> Python</span><span>89%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fa-solid fa-globe"></i> Web Development</h3>
+          <div class="skill-item">
+            <div class="skill-info"><span><i class="fa-brands fa-html5"></i> HTML</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span><i class="fa-brands fa-css3-alt"></i> CSS</span><span>85%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info"><span><i class="fa-brands fa-js"></i> JavaScript</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group-title"><i class="fa-solid fa-star"></i> Soft Skills</h3>
+          <div class="soft-skills">
+            <span class="soft-tag"><i class="fa-solid fa-puzzle-piece"></i> Problem Solving</span>
+            <span class="soft-tag"><i class="fa-solid fa-comments"></i> Communication</span>
+            <span class="soft-tag"><i class="fa-solid fa-users"></i> Team Collaboration</span>
+            <span class="soft-tag"><i class="fa-solid fa-chart-line"></i> Leadership</span>
+            <span class="soft-tag"><i class="fa-solid fa-clock"></i> Time Management</span>
+            <span class="soft-tag"><i class="fa-solid fa-brain"></i> Critical Thinking</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label reveal">03 / Projects</div>
+      <h2 class="section-title reveal">Featured Work</h2>
+      <div class="projects-grid">
+
+        <div class="project-card reveal">
+          <div class="project-number">01</div>
+          <div class="project-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <h3>College Event Management System</h3>
+          <p>A comprehensive platform to manage college events, handle student registrations, schedule activities, and streamline event coordination for administrators.</p>
+          <div class="project-tech">
+            <span>Java</span><span>MySQL</span><span>HTML/CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="proj-btn proj-btn-outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">02</div>
+          <div class="project-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Library Management System</h3>
+          <p>A digital library solution that tracks book inventory, manages issue and return records, maintains student details, and generates fine reports automatically.</p>
+          <div class="project-tech">
+            <span>Python</span><span>SQLite</span><span>Tkinter</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="proj-btn proj-btn-outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-number">03</div>
+          <div class="project-icon"><i class="fa-solid fa-traffic-light"></i></div>
+          <h3>Traffic Violation Detector</h3>
+          <p>A smart monitoring system concept that identifies traffic rule violations using pattern detection, generating alerts and logging incident data for authorities.</p>
+          <div class="project-tech">
+            <span>Python</span><span>OpenCV</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-btn"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="#" class="proj-btn proj-btn-outline"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <div class="section-label reveal">04 / Education</div>
+      <h2 class="section-title reveal">Academic Journey</h2>
+      <div class="timeline">
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-period">2026 — Present</div>
+            <h3>B.Tech Computer Science &amp; Business Systems</h3>
+            <p class="timeline-org">Coimbatore, India</p>
+            <p>Studying the intersection of computer science fundamentals and business strategy. Coursework covers data structures, algorithms, DBMS, software engineering, and business analytics.</p>
+            <div class="timeline-tags">
+              <span>Data Structures</span><span>Algorithms</span><span>DBMS</span><span>Software Engineering</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-period">2023 — 2024</div>
+            <h3>Higher Secondary Education (HSC)</h3>
+            <p class="timeline-org">Tamil Nadu State Board</p>
+            <p>Completed higher secondary with a focus on Mathematics and Computer Science, building a strong foundation for engineering studies.</p>
+            <div class="timeline-tags">
+              <span>Mathematics</span><span>Computer Science</span><span>Physics</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label reveal">05 / Contact</div>
+      <h2 class="section-title reveal">Let's Connect</h2>
+      <p class="contact-sub reveal">Open to internship opportunities, collaborations, and interesting projects. Feel free to reach out!</p>
+      <div class="contact-grid">
+
+        <div class="contact-links reveal">
+          <a href="mailto:deepikasd0811@gmail.com" class="contact-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span class="contact-label">Email</span>
+              <span class="contact-value">deepikasd0811@gmail.com</span>
+            </div>
+          </a>
+          <a href="https://linkedin.com" target="_blank" class="contact-card">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">https://www.linkedin.com/in/deepika-n-89b648376?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app</span>
+            </div>
+          </a>
+          <a href="https://github.com" target="_blank" class="contact-card">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">https://github.com/deepikasd0811</span>
+            </div>
+          </a>
+        </div>
+
+        <form class="contact-form reveal" onsubmit="handleForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <input type="text" placeholder="What's this about?" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <div id="form-msg" class="form-msg"></div>
+        </form>
+
+      </div>
+    </div>
+  </section>
+  <div class="contact-info">
+
+   <p><i class="fas fa-phone"></i> +91 8072115720</p>
+
+   
+
+
+
+</div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <a class="logo" href="#hero">DN<span class="dot">.</span></a>
+      <p>Designed &amp; built by <strong>Deepika N</strong> · 2024</p>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
